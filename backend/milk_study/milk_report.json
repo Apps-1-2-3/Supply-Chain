@@ -1,0 +1,579 @@
+{
+  "commodity": "Milk",
+  "definition": "One identified product: plain white fluid milk, one-gallon package",
+  "product_id": "1029743",
+  "metadata": {
+    "manufacturer_id": 69,
+    "department": "GROCERY",
+    "brand": "Private",
+    "product_category": "FLUID MILK PRODUCTS",
+    "product_type": "FLUID MILK WHITE ONLY",
+    "package_size": "1 GA"
+  },
+  "source": "84.51\u00b0 Customer Journey study via completejourney",
+  "source_url": "https://bradleyboehmke.github.io/completejourney/reference/products.html",
+  "transaction_rows": 7861,
+  "stores": 112,
+  "households": 1114,
+  "date_range": [
+    "2017-01-01",
+    "2018-01-01"
+  ],
+  "train_end": "2017-10-19",
+  "test_start": "2017-10-20",
+  "test_days": 74,
+  "target": "Daily packs purchased by the study household panel, aggregated across observed stores",
+  "selection": "Highest training-period purchased volume among verified one-gallon plain white milk products",
+  "models": [
+    {
+      "model": "Seasonal naive",
+      "mae": 13.891891891891891,
+      "rmse": 18.350933402875093,
+      "r2": -0.2889453962391546,
+      "wape_pct": 42.88694201084689
+    },
+    {
+      "model": "Ridge",
+      "mae": 11.700692572069551,
+      "rmse": 14.696549141728164,
+      "r2": 0.17329808480140407,
+      "wape_pct": 36.12228829091142
+    },
+    {
+      "model": "Gradient boosting",
+      "mae": 10.128948486524216,
+      "rmse": 12.750593712704887,
+      "r2": 0.3777297813955749,
+      "wape_pct": 31.27001201513525
+    }
+  ],
+  "best_by_test_mae": "Gradient boosting",
+  "validation": "Rolling one-day-ahead holdout; lag features use only previous observed purchases. No contemporaneous price or revenue is used as a future predictor.",
+  "limitations": [
+    "Purchases cover a household panel, not total store demand.",
+    "No observed inventory, expiry, spoilage, stockout flags, or procurement costs.",
+    "Package count is not litres. Prices are USD, not INR.",
+    "Data verifies milk type and size, but brand names and fat percentage are not supplied.",
+    "This dataset cannot validate the previous hourly stockout-recovery or clearance optimizer."
+  ],
+  "predictions": [
+    {
+      "date": "2017-10-20",
+      "actual": 20.0,
+      "Seasonal naive": 17.0,
+      "Ridge": 27.71880724199886,
+      "Gradient boosting": 22.557804037230138
+    },
+    {
+      "date": "2017-10-21",
+      "actual": 27.0,
+      "Seasonal naive": 16.0,
+      "Ridge": 24.55920289058869,
+      "Gradient boosting": 24.680059478676274
+    },
+    {
+      "date": "2017-10-22",
+      "actual": 57.0,
+      "Seasonal naive": 22.0,
+      "Ridge": 30.022139206954154,
+      "Gradient boosting": 31.31321841854344
+    },
+    {
+      "date": "2017-10-23",
+      "actual": 36.0,
+      "Seasonal naive": 39.0,
+      "Ridge": 35.95979432312461,
+      "Gradient boosting": 28.339408201015793
+    },
+    {
+      "date": "2017-10-24",
+      "actual": 22.0,
+      "Seasonal naive": 23.0,
+      "Ridge": 25.83843249661255,
+      "Gradient boosting": 22.897006577955707
+    },
+    {
+      "date": "2017-10-25",
+      "actual": 30.0,
+      "Seasonal naive": 20.0,
+      "Ridge": 20.057942500513306,
+      "Gradient boosting": 18.630094512517438
+    },
+    {
+      "date": "2017-10-26",
+      "actual": 16.0,
+      "Seasonal naive": 30.0,
+      "Ridge": 25.68005726912652,
+      "Gradient boosting": 27.245613775351554
+    },
+    {
+      "date": "2017-10-27",
+      "actual": 26.0,
+      "Seasonal naive": 20.0,
+      "Ridge": 20.04371260330161,
+      "Gradient boosting": 21.9515258069433
+    },
+    {
+      "date": "2017-10-28",
+      "actual": 31.0,
+      "Seasonal naive": 27.0,
+      "Ridge": 26.99543088834529,
+      "Gradient boosting": 33.362556198701654
+    },
+    {
+      "date": "2017-10-29",
+      "actual": 41.0,
+      "Seasonal naive": 57.0,
+      "Ridge": 30.609554900745533,
+      "Gradient boosting": 34.56386744829919
+    },
+    {
+      "date": "2017-10-30",
+      "actual": 39.0,
+      "Seasonal naive": 36.0,
+      "Ridge": 28.176531932440668,
+      "Gradient boosting": 26.474861231438247
+    },
+    {
+      "date": "2017-10-31",
+      "actual": 40.0,
+      "Seasonal naive": 22.0,
+      "Ridge": 27.86643549320229,
+      "Gradient boosting": 21.5986976840453
+    },
+    {
+      "date": "2017-11-01",
+      "actual": 42.0,
+      "Seasonal naive": 30.0,
+      "Ridge": 29.283805539011684,
+      "Gradient boosting": 31.394386043755798
+    },
+    {
+      "date": "2017-11-02",
+      "actual": 46.0,
+      "Seasonal naive": 16.0,
+      "Ridge": 33.34772891348646,
+      "Gradient boosting": 38.168125028695066
+    },
+    {
+      "date": "2017-11-03",
+      "actual": 36.0,
+      "Seasonal naive": 26.0,
+      "Ridge": 36.34177254032381,
+      "Gradient boosting": 38.83909801851333
+    },
+    {
+      "date": "2017-11-04",
+      "actual": 63.0,
+      "Seasonal naive": 31.0,
+      "Ridge": 32.84276362391034,
+      "Gradient boosting": 41.63787283868986
+    },
+    {
+      "date": "2017-11-05",
+      "actual": 79.0,
+      "Seasonal naive": 41.0,
+      "Ridge": 51.664754745318994,
+      "Gradient boosting": 46.14064114785956
+    },
+    {
+      "date": "2017-11-06",
+      "actual": 35.0,
+      "Seasonal naive": 39.0,
+      "Ridge": 49.11701123283367,
+      "Gradient boosting": 28.53801152489967
+    },
+    {
+      "date": "2017-11-07",
+      "actual": 31.0,
+      "Seasonal naive": 40.0,
+      "Ridge": 25.200178345298482,
+      "Gradient boosting": 27.106622515671294
+    },
+    {
+      "date": "2017-11-08",
+      "actual": 38.0,
+      "Seasonal naive": 42.0,
+      "Ridge": 24.83788518861503,
+      "Gradient boosting": 23.446314158708343
+    },
+    {
+      "date": "2017-11-09",
+      "actual": 20.0,
+      "Seasonal naive": 46.0,
+      "Ridge": 28.686673439823206,
+      "Gradient boosting": 37.88732116618082
+    },
+    {
+      "date": "2017-11-10",
+      "actual": 37.0,
+      "Seasonal naive": 36.0,
+      "Ridge": 21.002240878123033,
+      "Gradient boosting": 27.00724746702187
+    },
+    {
+      "date": "2017-11-11",
+      "actual": 45.0,
+      "Seasonal naive": 63.0,
+      "Ridge": 31.1761029492673,
+      "Gradient boosting": 42.50828177351615
+    },
+    {
+      "date": "2017-11-12",
+      "actual": 74.0,
+      "Seasonal naive": 79.0,
+      "Ridge": 36.68765267793387,
+      "Gradient boosting": 43.115043705098365
+    },
+    {
+      "date": "2017-11-13",
+      "actual": 35.0,
+      "Seasonal naive": 35.0,
+      "Ridge": 43.43615456850405,
+      "Gradient boosting": 31.999994617652437
+    },
+    {
+      "date": "2017-11-14",
+      "actual": 25.0,
+      "Seasonal naive": 31.0,
+      "Ridge": 24.008033674135746,
+      "Gradient boosting": 27.169235236349923
+    },
+    {
+      "date": "2017-11-15",
+      "actual": 23.0,
+      "Seasonal naive": 38.0,
+      "Ridge": 19.92288844254098,
+      "Gradient boosting": 18.44178701194139
+    },
+    {
+      "date": "2017-11-16",
+      "actual": 33.0,
+      "Seasonal naive": 20.0,
+      "Ridge": 21.083365691193702,
+      "Gradient boosting": 20.11205852299638
+    },
+    {
+      "date": "2017-11-17",
+      "actual": 31.0,
+      "Seasonal naive": 37.0,
+      "Ridge": 27.04370908479123,
+      "Gradient boosting": 26.87501579168617
+    },
+    {
+      "date": "2017-11-18",
+      "actual": 44.0,
+      "Seasonal naive": 45.0,
+      "Ridge": 29.24350071858288,
+      "Gradient boosting": 34.15928225263245
+    },
+    {
+      "date": "2017-11-19",
+      "actual": 51.0,
+      "Seasonal naive": 74.0,
+      "Ridge": 37.93667116275337,
+      "Gradient boosting": 46.278332087228954
+    },
+    {
+      "date": "2017-11-20",
+      "actual": 43.0,
+      "Seasonal naive": 35.0,
+      "Ridge": 29.344167226819998,
+      "Gradient boosting": 31.732282504969945
+    },
+    {
+      "date": "2017-11-21",
+      "actual": 44.0,
+      "Seasonal naive": 25.0,
+      "Ridge": 26.794292805572194,
+      "Gradient boosting": 30.034551301425417
+    },
+    {
+      "date": "2017-11-22",
+      "actual": 40.0,
+      "Seasonal naive": 23.0,
+      "Ridge": 29.787737499590214,
+      "Gradient boosting": 34.63901996349317
+    },
+    {
+      "date": "2017-11-23",
+      "actual": 33.0,
+      "Seasonal naive": 33.0,
+      "Ridge": 27.685114146360853,
+      "Gradient boosting": 37.92546251052966
+    },
+    {
+      "date": "2017-11-24",
+      "actual": 28.0,
+      "Seasonal naive": 31.0,
+      "Ridge": 26.742766723683946,
+      "Gradient boosting": 27.6437450886374
+    },
+    {
+      "date": "2017-11-25",
+      "actual": 24.0,
+      "Seasonal naive": 44.0,
+      "Ridge": 25.711322402182873,
+      "Gradient boosting": 34.23607355360171
+    },
+    {
+      "date": "2017-11-26",
+      "actual": 41.0,
+      "Seasonal naive": 51.0,
+      "Ridge": 26.902829401554943,
+      "Gradient boosting": 34.81893128374471
+    },
+    {
+      "date": "2017-11-27",
+      "actual": 40.0,
+      "Seasonal naive": 43.0,
+      "Ridge": 23.196165818699306,
+      "Gradient boosting": 31.845371525802417
+    },
+    {
+      "date": "2017-11-28",
+      "actual": 48.0,
+      "Seasonal naive": 44.0,
+      "Ridge": 23.350309570428827,
+      "Gradient boosting": 33.931419008493556
+    },
+    {
+      "date": "2017-11-29",
+      "actual": 42.0,
+      "Seasonal naive": 40.0,
+      "Ridge": 29.36819446897926,
+      "Gradient boosting": 36.09208831797266
+    },
+    {
+      "date": "2017-11-30",
+      "actual": 46.0,
+      "Seasonal naive": 33.0,
+      "Ridge": 28.846038993556036,
+      "Gradient boosting": 41.317304124651976
+    },
+    {
+      "date": "2017-12-01",
+      "actual": 25.0,
+      "Seasonal naive": 28.0,
+      "Ridge": 32.670635712178736,
+      "Gradient boosting": 43.08750762822271
+    },
+    {
+      "date": "2017-12-02",
+      "actual": 53.0,
+      "Seasonal naive": 24.0,
+      "Ridge": 23.98185415375464,
+      "Gradient boosting": 31.97976440268055
+    },
+    {
+      "date": "2017-12-03",
+      "actual": 73.0,
+      "Seasonal naive": 41.0,
+      "Ridge": 41.64576206190458,
+      "Gradient boosting": 46.43295517907897
+    },
+    {
+      "date": "2017-12-04",
+      "actual": 12.0,
+      "Seasonal naive": 40.0,
+      "Ridge": 43.036133647396426,
+      "Gradient boosting": 31.608379623634818
+    },
+    {
+      "date": "2017-12-05",
+      "actual": 16.0,
+      "Seasonal naive": 48.0,
+      "Ridge": 10.630652416049502,
+      "Gradient boosting": 14.631858593153705
+    },
+    {
+      "date": "2017-12-06",
+      "actual": 11.0,
+      "Seasonal naive": 42.0,
+      "Ridge": 13.811645602326175,
+      "Gradient boosting": 19.32263805869592
+    },
+    {
+      "date": "2017-12-07",
+      "actual": 10.0,
+      "Seasonal naive": 46.0,
+      "Ridge": 11.673563116295462,
+      "Gradient boosting": 20.365017079917305
+    },
+    {
+      "date": "2017-12-08",
+      "actual": 14.0,
+      "Seasonal naive": 25.0,
+      "Ridge": 12.41124647830705,
+      "Gradient boosting": 15.309015388168303
+    },
+    {
+      "date": "2017-12-09",
+      "actual": 13.0,
+      "Seasonal naive": 53.0,
+      "Ridge": 14.862339266658996,
+      "Gradient boosting": 10.647548246959431
+    },
+    {
+      "date": "2017-12-10",
+      "actual": 19.0,
+      "Seasonal naive": 73.0,
+      "Ridge": 15.99484429572545,
+      "Gradient boosting": 18.141758095098112
+    },
+    {
+      "date": "2017-12-11",
+      "actual": 18.0,
+      "Seasonal naive": 12.0,
+      "Ridge": 11.184250474205568,
+      "Gradient boosting": 23.70317301896838
+    },
+    {
+      "date": "2017-12-12",
+      "actual": 6.0,
+      "Seasonal naive": 16.0,
+      "Ridge": 13.160711889722148,
+      "Gradient boosting": 19.967851646837307
+    },
+    {
+      "date": "2017-12-13",
+      "actual": 5.0,
+      "Seasonal naive": 11.0,
+      "Ridge": 7.9185126077787675,
+      "Gradient boosting": 15.16712282736885
+    },
+    {
+      "date": "2017-12-14",
+      "actual": 17.0,
+      "Seasonal naive": 10.0,
+      "Ridge": 9.427698366739714,
+      "Gradient boosting": 14.762172126017077
+    },
+    {
+      "date": "2017-12-15",
+      "actual": 8.0,
+      "Seasonal naive": 14.0,
+      "Ridge": 16.124753314008306,
+      "Gradient boosting": 23.278153705460664
+    },
+    {
+      "date": "2017-12-16",
+      "actual": 19.0,
+      "Seasonal naive": 13.0,
+      "Ridge": 15.274506279719773,
+      "Gradient boosting": 16.5225875924943
+    },
+    {
+      "date": "2017-12-17",
+      "actual": 14.0,
+      "Seasonal naive": 19.0,
+      "Ridge": 24.78998012672365,
+      "Gradient boosting": 29.511972416962877
+    },
+    {
+      "date": "2017-12-18",
+      "actual": 27.0,
+      "Seasonal naive": 18.0,
+      "Ridge": 7.4767990373386795,
+      "Gradient boosting": 16.949886854654874
+    },
+    {
+      "date": "2017-12-19",
+      "actual": 16.0,
+      "Seasonal naive": 6.0,
+      "Ridge": 17.43005852147972,
+      "Gradient boosting": 20.832145845333088
+    },
+    {
+      "date": "2017-12-20",
+      "actual": 26.0,
+      "Seasonal naive": 5.0,
+      "Ridge": 13.222890569451236,
+      "Gradient boosting": 21.76631955608276
+    },
+    {
+      "date": "2017-12-21",
+      "actual": 35.0,
+      "Seasonal naive": 17.0,
+      "Ridge": 20.479765996655495,
+      "Gradient boosting": 18.552334828246032
+    },
+    {
+      "date": "2017-12-22",
+      "actual": 37.0,
+      "Seasonal naive": 8.0,
+      "Ridge": 28.136447979920085,
+      "Gradient boosting": 32.531294355852616
+    },
+    {
+      "date": "2017-12-23",
+      "actual": 43.0,
+      "Seasonal naive": 19.0,
+      "Ridge": 30.939853117907195,
+      "Gradient boosting": 35.88902207301437
+    },
+    {
+      "date": "2017-12-24",
+      "actual": 49.0,
+      "Seasonal naive": 14.0,
+      "Ridge": 36.823020764371414,
+      "Gradient boosting": 41.37439534270238
+    },
+    {
+      "date": "2017-12-25",
+      "actual": 0.0,
+      "Seasonal naive": 27.0,
+      "Ridge": 30.329899260128336,
+      "Gradient boosting": 31.67040819444974
+    },
+    {
+      "date": "2017-12-26",
+      "actual": 26.0,
+      "Seasonal naive": 16.0,
+      "Ridge": 4.331206330500073,
+      "Gradient boosting": 12.465620494788489
+    },
+    {
+      "date": "2017-12-27",
+      "actual": 31.0,
+      "Seasonal naive": 26.0,
+      "Ridge": 20.29401847069027,
+      "Gradient boosting": 20.05344372074867
+    },
+    {
+      "date": "2017-12-28",
+      "actual": 39.0,
+      "Seasonal naive": 35.0,
+      "Ridge": 25.56647670921939,
+      "Gradient boosting": 26.206326822448755
+    },
+    {
+      "date": "2017-12-29",
+      "actual": 31.0,
+      "Seasonal naive": 37.0,
+      "Ridge": 31.032560741613928,
+      "Gradient boosting": 40.81633815468965
+    },
+    {
+      "date": "2017-12-30",
+      "actual": 48.0,
+      "Seasonal naive": 43.0,
+      "Ridge": 28.672704027373932,
+      "Gradient boosting": 33.141203799352965
+    },
+    {
+      "date": "2017-12-31",
+      "actual": 48.0,
+      "Seasonal naive": 49.0,
+      "Ridge": 39.115038654181795,
+      "Gradient boosting": 42.49537509834311
+    },
+    {
+      "date": "2018-01-01",
+      "actual": 6.0,
+      "Seasonal naive": 0.0,
+      "Ridge": 36.67890454887113,
+      "Gradient boosting": 32.861622910109006
+    }
+  ]
+}

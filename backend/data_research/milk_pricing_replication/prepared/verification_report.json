@@ -1,0 +1,142 @@
+{
+  "repository": "https://github.com/aaronadalja/dynamic-milk-pricing-replication-1",
+  "commit": "a40198f59fc7eca526e0d206b34f78013a5b2623",
+  "dashboard_changed": false,
+  "original_workbook_sheets": [
+    "2023 data",
+    "2022 data",
+    "combined"
+  ],
+  "verified_field_data": {
+    "rows_2023": 168,
+    "unique_dates": 28,
+    "date_range": [
+      "2023-08-29",
+      "2023-09-25"
+    ],
+    "upcs": 9,
+    "prices_usd_per_half_gallon": [
+      1.39,
+      2.59,
+      3.39
+    ],
+    "zero_sales_rows": 18,
+    "max_revenue_reconciliation_error_usd": 1.4210854715202004e-14,
+    "two_percent_rows": 56,
+    "two_percent_units": 588,
+    "two_percent_litres": 1112.911064496,
+    "shelf_bands": {
+      "0_to_3_days": 42,
+      "8_to_21_days": 42,
+      "standard": 84
+    },
+    "2022_ppu_inconsistent_rows": 80,
+    "2022_decision": "Excluded from prepared model table; do not repair or silently use ppu/revpunt.",
+    "exact_expiry_available": false,
+    "inventory_or_procurement_cost_available": false
+  },
+  "verified_lab_data": {
+    "raw_rows": 1520,
+    "participants": 152,
+    "missing_bid_rows": 1,
+    "initial_round_no_shelf_life_rows": 152,
+    "shelf_life_levels_days": [
+      -1.0,
+      0.0,
+      1.0,
+      3.0,
+      5.0,
+      7.0,
+      10.0,
+      14.0,
+      19.0
+    ],
+    "eligible_nonnegative_rows": 1215
+  },
+  "valuation_model_feasibility": {
+    "target": "Observed incentivized auction bid in USD, NOT supermarket litres sold",
+    "split": "80/20 held-out participants; all repeated bids by a participant remain together",
+    "train_participants": 121,
+    "test_participants": 31,
+    "train_rows": 968,
+    "test_rows": 247,
+    "mean_bid_baseline": {
+      "mae": 0.9792040017398868,
+      "rmse": 1.2135974726378302,
+      "r2": -0.07726252624308882
+    },
+    "learned_monotonic_shelf_life_model": {
+      "mae": 0.8317191421019172,
+      "rmse": 1.030859084940243,
+      "r2": 0.22273192270886788
+    },
+    "learned_shelf_life_points": [
+      {
+        "days": 0.0,
+        "predicted_bid_usd": 0.6047107438016529
+      },
+      {
+        "days": 1.0,
+        "predicted_bid_usd": 1.1417355371900824
+      },
+      {
+        "days": 3.0,
+        "predicted_bid_usd": 1.3202479338842972
+      },
+      {
+        "days": 5.0,
+        "predicted_bid_usd": 1.8005785123966942
+      },
+      {
+        "days": 7.0,
+        "predicted_bid_usd": 2.1885950413223143
+      },
+      {
+        "days": 10.0,
+        "predicted_bid_usd": 2.416198347107439
+      },
+      {
+        "days": 14.0,
+        "predicted_bid_usd": 2.6170247933884294
+      },
+      {
+        "days": 19.0,
+        "predicted_bid_usd": 2.739338842975207
+      }
+    ],
+    "note": "Shape constraint is a modeling prior; bid levels are learned. Information-treatment groups are pooled. This is an independent feasibility check, not replication of the paper Tobit/panel models."
+  },
+  "field_model_feasibility": {
+    "scope": "Exploratory 2% half-gallon milk daily unit-sales model; no deployment claim",
+    "train_end": "2023-09-19",
+    "test_start": "2023-09-20",
+    "train_dates": 22,
+    "test_dates": 6,
+    "train_rows": 38,
+    "test_rows": 18,
+    "mean_by_shelf_life_band_baseline": {
+      "mae": 3.5353535353535355,
+      "rmse": 4.206515713632342,
+      "r2": 0.2609118317019977
+    },
+    "poisson_price_band_weekday_model": {
+      "mae": 3.2350310763549346,
+      "rmse": 3.838245235077028,
+      "r2": 0.38465785986751977
+    },
+    "learned_log_price_coefficient": -0.6341310973890434,
+    "optimizer_converged": true,
+    "training_price_levels": [
+      1.39,
+      2.59,
+      3.39
+    ],
+    "note": "Very small single-store pilot; policy week, availability and competing shelf-life alternatives confound unrestricted elasticity interpretation. Negative price sign is constrained. Test dates are not used to fit parameters."
+  },
+  "decision": {
+    "supported": "Empirical day-level milk shelf-life valuation modeling and an exploratory expiry-band/price sales prototype.",
+    "not_confirmed": "Reliable 4-hour vs 5-hour litres sold, exact batch expiry, inventory-censored demand, an Indian retailer INR price response, or validated profit gain.",
+    "fusion_rule": "Use lab valuation and supermarket sales as separate linked research components. There is no participant-to-sales key; no row-level merge or assigned expiry timestamp is legitimate.",
+    "raw_quantity_meaning": "Field units are observed half-gallon containers sold. Lab bids are valuations, never relabeled quantities."
+  }
+}

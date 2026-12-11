@@ -1,0 +1,10 @@
+{
+  "products.rda": {
+    "source": "https://raw.githubusercontent.com/bradleyboehmke/completejourney/master/data/products.rda",
+    "sha256": "a80c6df33623b4af296ae9f317a6647e369db7e8ce7e7baed0e1bf44b9d979e5"
+  },
+  "transactions.rds": {
+    "source": "https://raw.githubusercontent.com/bradleyboehmke/completejourney/master/data/transactions.rds",
+    "sha256": "1fa0700033f1e5d9bb6b09e2be063d8d68474d346e95c50f2833e09d083e0007"
+  }
+}

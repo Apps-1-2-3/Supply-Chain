@@ -1,0 +1,21 @@
+Location,Total Land Area (acres),Number of Cows,Farm Size,Date,Product ID,Product Name,Brand,Quantity (liters/kg),Price per Unit,Total Value,Shelf Life (days),Storage Condition,Production Date,Expiration Date,Quantity Sold (liters/kg),Price per Unit (sold),Approx. Total Revenue(INR),Customer Location,Sales Channel,Quantity in Stock (liters/kg),Minimum Stock Threshold (liters/kg),Reorder Quantity (liters/kg)
+Uttar Pradesh,19.19,44,Large,2021-12-01,1,Milk,Amul,687.48,42.61,29293.5228,22,Tetra Pack,2021-10-03,2021-10-25,558,39.24,21895.92,Kerala,Wholesale,129,43.17,181.1
+Kerala,14.97,71,Small,2020-02-22,1,Milk,Mother Dairy,821.52,11.58,9513.2016,1,Polythene Packet,2020-01-31,2020-02-01,778,8.69,6760.82,Gujarat,Retail,43,89.45,28.11
+Tamil Nadu,534.5,52,Medium,2021-06-15,1,Milk,Amul,896.89,93.72,84056.5308,28,Tetra Pack,2021-05-22,2021-06-19,486,96.08,46694.88,Telangana,Wholesale,410,26.87,92.23
+Bihar,639.32,25,Large,2022-04-28,1,Milk,Raj,652.4,61.24,39952.976,1,Polythene Packet,2022-04-12,2022-04-13,389,65.53,25491.17,Telangana,Retail,263,45.01,121.01
+Rajasthan,332.75,98,Medium,2019-10-23,1,Milk,Sudha,865.01,46.37,40110.5137,2,Polythene Packet,2019-10-11,2019-10-13,302,42.34,12786.68,Delhi,Retail,563,70.1,170.61
+Madhya Pradesh,343.51,12,Medium,2020-05-03,1,Milk,Raj,834.13,25.48,21253.6324,1,Polythene Packet,2020-03-25,2020-03-26,406,27.22,11051.32,Telangana,Online,428,58.16,128.69
+Uttar Pradesh,377.27,100,Medium,2021-11-07,1,Milk,Mother Dairy,62.79,95.03,5966.9337,21,Tetra Pack,2021-09-17,2021-10-08,16,93.22,1491.52,Bihar,Wholesale,46,10.47,152.91
+Jharkhand,478.25,40,Large,2022-06-15,1,Milk,Raj,156.97,81.7,12824.449,1,Polythene Packet,2022-06-06,2022-06-07,103,80.26,8266.78,Chandigarh,Retail,53,38.15,44.82
+Delhi,872.78,35,Large,2020-05-11,1,Milk,Sudha,373.21,38.88,14510.4048,1,Polythene Packet,2020-05-10,2020-05-11,166,36.18,6005.88,Rajasthan,Retail,207,26.68,44.52
+Haryana,829.55,32,Medium,2022-07-02,1,Milk,Amul,928.93,50.94,47319.6942,22,Tetra Pack,2022-05-26,2022-06-17,869,54.74,47569.06,Jharkhand,Online,59,97.61,158.99
+Jharkhand,53.08,95,Medium,2022-01-05,1,Milk,Sudha,999.78,49.06,49049.2068,2,Polythene Packet,2021-12-19,2021-12-21,499,48.14,24021.86,Rajasthan,Online,500,39.56,41.02
+Karnataka,728.93,94,Large,2022-11-23,1,Milk,Sudha,280.1,78.72,22049.472,29,Tetra Pack,2022-11-20,2022-12-19,163,75.83,12360.29,Rajasthan,Retail,117,39.3,119.41
+Delhi,872.75,29,Large,2019-11-23,1,Milk,Sudha,229.17,29.49,6758.2233,28,Tetra Pack,2019-10-28,2019-11-25,159,34.04,5412.36,Kerala,Wholesale,70,28.29,22.58
+Gujarat,178.74,14,Large,2022-04-21,1,Milk,Raj,105.47,27.19,2867.7293,1,Polythene Packet,2022-03-05,2022-03-06,50,27.0,1350.0,West Bengal,Wholesale,55,79.2,64.33
+Jharkhand,490.22,66,Large,2021-08-21,1,Milk,Sudha,904.53,21.58,19519.7574,2,Polythene Packet,2021-07-13,2021-07-15,129,22.4,2889.6,Maharashtra,Online,775,97.75,180.13
+Chandigarh,479.23,23,Large,2019-01-26,1,Milk,Mother Dairy,86.33,48.91,4222.400299999999,28,Tetra Pack,2018-12-11,2019-01-08,84,45.16,3793.44,Rajasthan,Online,2,32.22,91.81
+Kerala,299.33,58,Small,2021-04-04,1,Milk,Sudha,662.83,73.51,48724.63330000001,23,Tetra Pack,2021-03-21,2021-04-13,131,75.47,9886.57,Uttar Pradesh,Online,531,61.61,147.88
+Delhi,550.58,89,Small,2022-03-01,1,Milk,Sudha,59.99,51.59,3094.8841,27,Tetra Pack,2022-02-25,2022-03-24,22,51.83,1140.26,Karnataka,Online,37,30.77,164.92
+Chandigarh,679.85,39,Large,2022-05-17,1,Milk,Amul,571.63,93.68,53550.29840000001,1,Polythene Packet,2022-05-03,2022-05-04,480,98.2,47136.0,Karnataka,Online,91,12.33,116.74
+Tamil Nadu,43.5,33,Medium,2022-01-05,1,Milk,Sudha,234.32,14.61,3423.4152,21,Tetra Pack,2022-01-02,2022-01-23,190,16.3,3097.0,Telangana,Wholesale,44,33.15,99.45

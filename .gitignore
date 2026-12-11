@@ -1,0 +1,15 @@
+backend/.venv/
+backend/data/*
+!backend/data/.gitkeep
+backend/ml/artifacts/*
+!backend/ml/artifacts/.gitkeep
+**/__pycache__/
+frontend/node_modules/
+frontend/.next/
+frontend/.env.local
+*.log
+*.tsbuildinfo
+backend/milk_study/*.rda
+backend/milk_study/*.rds
+backend/milk_study/*.parquet
+backend/milk_study/*.joblib

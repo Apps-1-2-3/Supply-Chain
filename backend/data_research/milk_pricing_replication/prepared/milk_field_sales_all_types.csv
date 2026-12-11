@@ -1,0 +1,169 @@
+date,upc,milk_type,description,shelf_life_band,shelf_life_lower_days,shelf_life_upper_days,exact_expiry_timestamp,units_sold,revenue_usd,price_usd_per_half_gallon,litres_sold,price_usd_per_litre,phase,source_file,source_sheet,source_excel_row
+2023-08-29,81920600231,2_percent,CD 2% MLK HLH GAL,standard,,,,17,44.03,2.59,32.176000164,1.3684112312152088,pre_experiment,rawdata_study2.xlsx,2023 data,2
+2023-08-29,81920600230,skim,CD SKIM HLF GAL,standard,,,,3,7.77,2.59,5.678117675999999,1.3684112312152088,pre_experiment,rawdata_study2.xlsx,2023 data,3
+2023-08-29,81920600232,whole,CD WHL MLK HLF GAL,standard,,,,18,46.62,2.59,34.068706055999996,1.3684112312152088,pre_experiment,rawdata_study2.xlsx,2023 data,4
+2023-08-30,81920600231,2_percent,CD 2% MLK HLH GAL,standard,,,,26,67.34,2.59,49.210353192,1.3684112312152088,pre_experiment,rawdata_study2.xlsx,2023 data,5
+2023-08-30,81920600230,skim,CD SKIM HLF GAL,standard,,,,9,23.31,2.59,17.034353027999998,1.3684112312152088,pre_experiment,rawdata_study2.xlsx,2023 data,6
+2023-08-30,81920600232,whole,CD WHL MLK HLF GAL,standard,,,,18,46.62,2.59,34.068706055999996,1.3684112312152088,pre_experiment,rawdata_study2.xlsx,2023 data,7
+2023-08-31,81920600231,2_percent,CD 2% MLK HLH GAL,standard,,,,21,54.39,2.59,39.746823731999996,1.3684112312152088,pre_experiment,rawdata_study2.xlsx,2023 data,8
+2023-08-31,81920600230,skim,CD SKIM HLF GAL,standard,,,,8,20.72,2.59,15.141647136,1.3684112312152088,pre_experiment,rawdata_study2.xlsx,2023 data,9
+2023-08-31,81920600232,whole,CD WHL MLK HLF GAL,standard,,,,20,51.8,2.59,37.85411784,1.3684112312152088,pre_experiment,rawdata_study2.xlsx,2023 data,10
+2023-09-01,81920600231,2_percent,CD 2% MLK HLH GAL,standard,,,,14,36.26,2.59,26.497882488,1.3684112312152088,pre_experiment,rawdata_study2.xlsx,2023 data,11
+2023-09-01,81920600230,skim,CD SKIM HLF GAL,standard,,,,14,36.26,2.59,26.497882488,1.3684112312152088,pre_experiment,rawdata_study2.xlsx,2023 data,12
+2023-09-01,81920600232,whole,CD WHL MLK HLF GAL,standard,,,,28,72.52,2.59,52.995764976,1.3684112312152088,pre_experiment,rawdata_study2.xlsx,2023 data,13
+2023-09-02,81920600231,2_percent,CD 2% MLK HLH GAL,standard,,,,20,51.8,2.59,37.85411784,1.3684112312152088,pre_experiment,rawdata_study2.xlsx,2023 data,14
+2023-09-02,81920600230,skim,CD SKIM HLF GAL,standard,,,,4,10.36,2.59,7.570823568,1.3684112312152088,pre_experiment,rawdata_study2.xlsx,2023 data,15
+2023-09-02,81920600232,whole,CD WHL MLK HLF GAL,standard,,,,32,82.88,2.59,60.566588544,1.3684112312152088,pre_experiment,rawdata_study2.xlsx,2023 data,16
+2023-09-03,81920600231,2_percent,CD 2% MLK HLH GAL,standard,,,,21,54.39,2.59,39.746823731999996,1.3684112312152088,pre_experiment,rawdata_study2.xlsx,2023 data,17
+2023-09-03,81920600230,skim,CD SKIM HLF GAL,standard,,,,7,18.13,2.59,13.248941244,1.3684112312152088,pre_experiment,rawdata_study2.xlsx,2023 data,18
+2023-09-03,81920600232,whole,CD WHL MLK HLF GAL,standard,,,,14,36.26,2.59,26.497882488,1.3684112312152088,pre_experiment,rawdata_study2.xlsx,2023 data,19
+2023-09-04,81920600231,2_percent,CD 2% MLK HLH GAL,standard,,,,21,54.39,2.59,39.746823731999996,1.3684112312152088,pre_experiment,rawdata_study2.xlsx,2023 data,20
+2023-09-04,81920600230,skim,CD SKIM HLF GAL,standard,,,,8,20.72,2.59,15.141647136,1.3684112312152088,pre_experiment,rawdata_study2.xlsx,2023 data,21
+2023-09-04,81920600232,whole,CD WHL MLK HLF GAL,standard,,,,17,44.03,2.59,32.176000164,1.3684112312152088,pre_experiment,rawdata_study2.xlsx,2023 data,22
+2023-09-05,81920600231,2_percent,CD 2% MLK HLH GAL,standard,,,,32,82.88,2.59,60.566588544,1.3684112312152088,pre_experiment,rawdata_study2.xlsx,2023 data,23
+2023-09-05,81920600230,skim,CD SKIM HLF GAL,standard,,,,7,18.13,2.59,13.248941244,1.3684112312152088,pre_experiment,rawdata_study2.xlsx,2023 data,24
+2023-09-05,81920600232,whole,CD WHL MLK HLF GAL,standard,,,,24,62.16,2.59,45.424941407999995,1.3684112312152088,pre_experiment,rawdata_study2.xlsx,2023 data,25
+2023-09-06,81920600231,2_percent,CD 2% MLK HLH GAL,standard,,,,6,15.54,2.59,11.356235351999999,1.3684112312152088,pre_experiment,rawdata_study2.xlsx,2023 data,26
+2023-09-06,81920600230,skim,CD SKIM HLF GAL,standard,,,,9,23.31,2.59,17.034353027999998,1.3684112312152088,pre_experiment,rawdata_study2.xlsx,2023 data,27
+2023-09-06,81920600232,whole,CD WHL MLK HLF GAL,standard,,,,23,59.57,2.59,43.532235516,1.3684112312152088,pre_experiment,rawdata_study2.xlsx,2023 data,28
+2023-09-07,81920600231,2_percent,CD 2% MLK HLH GAL,standard,,,,16,41.44,2.59,30.283294272,1.3684112312152088,pre_experiment,rawdata_study2.xlsx,2023 data,29
+2023-09-07,81920600230,skim,CD SKIM HLF GAL,standard,,,,5,12.95,2.59,9.46352946,1.3684112312152088,pre_experiment,rawdata_study2.xlsx,2023 data,30
+2023-09-07,81920600232,whole,CD WHL MLK HLF GAL,standard,,,,17,44.03,2.59,32.176000164,1.3684112312152088,pre_experiment,rawdata_study2.xlsx,2023 data,31
+2023-09-08,81920600231,2_percent,CD 2% MLK HLH GAL,standard,,,,10,25.9,2.59,18.92705892,1.3684112312152088,pre_experiment,rawdata_study2.xlsx,2023 data,32
+2023-09-08,81920600230,skim,CD SKIM HLF GAL,standard,,,,7,18.13,2.59,13.248941244,1.3684112312152088,pre_experiment,rawdata_study2.xlsx,2023 data,33
+2023-09-08,81920600232,whole,CD WHL MLK HLF GAL,standard,,,,26,67.34,2.59,49.210353192,1.3684112312152088,pre_experiment,rawdata_study2.xlsx,2023 data,34
+2023-09-09,81920600231,2_percent,CD 2% MLK HLH GAL,standard,,,,27,69.93,2.59,51.103059084,1.3684112312152088,pre_experiment,rawdata_study2.xlsx,2023 data,35
+2023-09-09,81920600230,skim,CD SKIM HLF GAL,standard,,,,5,12.95,2.59,9.46352946,1.3684112312152088,pre_experiment,rawdata_study2.xlsx,2023 data,36
+2023-09-09,81920600232,whole,CD WHL MLK HLF GAL,standard,,,,22,56.98,2.59,41.639529624,1.3684112312152088,pre_experiment,rawdata_study2.xlsx,2023 data,37
+2023-09-10,81920600231,2_percent,CD 2% MLK HLH GAL,standard,,,,32,82.88,2.59,60.566588544,1.3684112312152088,pre_experiment,rawdata_study2.xlsx,2023 data,38
+2023-09-10,81920600230,skim,CD SKIM HLF GAL,standard,,,,15,38.85,2.59,28.39058838,1.3684112312152088,pre_experiment,rawdata_study2.xlsx,2023 data,39
+2023-09-10,81920600232,whole,CD WHL MLK HLF GAL,standard,,,,18,46.62,2.59,34.068706055999996,1.3684112312152088,pre_experiment,rawdata_study2.xlsx,2023 data,40
+2023-09-11,81920600231,2_percent,CD 2% MLK HLH GAL,standard,,,,14,36.26,2.59,26.497882488,1.3684112312152088,pre_experiment,rawdata_study2.xlsx,2023 data,41
+2023-09-11,81920600230,skim,CD SKIM HLF GAL,standard,,,,6,15.54,2.59,11.356235351999999,1.3684112312152088,pre_experiment,rawdata_study2.xlsx,2023 data,42
+2023-09-11,81920600232,whole,CD WHL MLK HLF GAL,standard,,,,19,49.21,2.59,35.961411948,1.3684112312152088,pre_experiment,rawdata_study2.xlsx,2023 data,43
+2023-09-12,81920600253,2_percent,CD 2% MLK 0-3,0_to_3_days,0.0,3.0,,0,0.0,2.59,0.0,1.3684112312152088,uniform_price_week,rawdata_study2.xlsx,2023 data,44
+2023-09-12,81920600252,2_percent,CD 2% MLK 8-21,8_to_21_days,8.0,21.0,,11,28.49,2.59,20.819764812,1.3684112312152088,uniform_price_week,rawdata_study2.xlsx,2023 data,45
+2023-09-12,81920600231,2_percent,CD 2% MLK HLH GAL,standard,,,,6,15.54,2.59,11.356235351999999,1.3684112312152088,uniform_price_week,rawdata_study2.xlsx,2023 data,46
+2023-09-12,81920600251,skim,CD SKIM 0-3,0_to_3_days,0.0,3.0,,1,2.59,2.59,1.892705892,1.3684112312152088,uniform_price_week,rawdata_study2.xlsx,2023 data,47
+2023-09-12,81920600230,skim,CD SKIM HLF GAL,standard,,,,1,2.59,2.59,1.892705892,1.3684112312152088,uniform_price_week,rawdata_study2.xlsx,2023 data,48
+2023-09-12,81920600250,skim,CD SKM 8-21,8_to_21_days,8.0,21.0,,5,12.95,2.59,9.46352946,1.3684112312152088,uniform_price_week,rawdata_study2.xlsx,2023 data,49
+2023-09-12,81920600255,whole,CD WHL 0-3,0_to_3_days,0.0,3.0,,1,2.59,2.59,1.892705892,1.3684112312152088,uniform_price_week,rawdata_study2.xlsx,2023 data,50
+2023-09-12,81920600254,whole,CD WHL MLK 8-21,8_to_21_days,8.0,21.0,,18,46.62,2.59,34.068706055999996,1.3684112312152088,uniform_price_week,rawdata_study2.xlsx,2023 data,51
+2023-09-12,81920600232,whole,CD WHL MLK HLF GAL,standard,,,,7,18.13,2.59,13.248941244,1.3684112312152088,uniform_price_week,rawdata_study2.xlsx,2023 data,52
+2023-09-13,81920600253,2_percent,CD 2% MLK 0-3,0_to_3_days,0.0,3.0,,1,2.59,2.59,1.892705892,1.3684112312152088,uniform_price_week,rawdata_study2.xlsx,2023 data,53
+2023-09-13,81920600252,2_percent,CD 2% MLK 8-21,8_to_21_days,8.0,21.0,,14,36.26,2.59,26.497882488,1.3684112312152088,uniform_price_week,rawdata_study2.xlsx,2023 data,54
+2023-09-13,81920600231,2_percent,CD 2% MLK HLH GAL,standard,,,,3,7.77,2.59,5.678117675999999,1.3684112312152088,uniform_price_week,rawdata_study2.xlsx,2023 data,55
+2023-09-13,81920600251,skim,CD SKIM 0-3,0_to_3_days,0.0,3.0,,5,12.95,2.59,9.46352946,1.3684112312152088,uniform_price_week,rawdata_study2.xlsx,2023 data,56
+2023-09-13,81920600230,skim,CD SKIM HLF GAL,standard,,,,2,5.18,2.59,3.785411784,1.3684112312152088,uniform_price_week,rawdata_study2.xlsx,2023 data,57
+2023-09-13,81920600250,skim,CD SKM 8-21,8_to_21_days,8.0,21.0,,9,23.31,2.59,17.034353027999998,1.3684112312152088,uniform_price_week,rawdata_study2.xlsx,2023 data,58
+2023-09-13,81920600255,whole,CD WHL 0-3,0_to_3_days,0.0,3.0,,1,2.59,2.59,1.892705892,1.3684112312152088,uniform_price_week,rawdata_study2.xlsx,2023 data,59
+2023-09-13,81920600254,whole,CD WHL MLK 8-21,8_to_21_days,8.0,21.0,,14,36.26,2.59,26.497882488,1.3684112312152088,uniform_price_week,rawdata_study2.xlsx,2023 data,60
+2023-09-13,81920600232,whole,CD WHL MLK HLF GAL,standard,,,,5,12.95,2.59,9.46352946,1.3684112312152088,uniform_price_week,rawdata_study2.xlsx,2023 data,61
+2023-09-14,81920600253,2_percent,CD 2% MLK 0-3,0_to_3_days,0.0,3.0,,2,5.18,2.59,3.785411784,1.3684112312152088,uniform_price_week,rawdata_study2.xlsx,2023 data,62
+2023-09-14,81920600252,2_percent,CD 2% MLK 8-21,8_to_21_days,8.0,21.0,,19,49.21,2.59,35.961411948,1.3684112312152088,uniform_price_week,rawdata_study2.xlsx,2023 data,63
+2023-09-14,81920600231,2_percent,CD 2% MLK HLH GAL,standard,,,,4,10.36,2.59,7.570823568,1.3684112312152088,uniform_price_week,rawdata_study2.xlsx,2023 data,64
+2023-09-14,81920600251,skim,CD SKIM 0-3,0_to_3_days,0.0,3.0,,0,0.0,2.59,0.0,1.3684112312152088,uniform_price_week,rawdata_study2.xlsx,2023 data,65
+2023-09-14,81920600230,skim,CD SKIM HLF GAL,standard,,,,0,0.0,2.59,0.0,1.3684112312152088,uniform_price_week,rawdata_study2.xlsx,2023 data,66
+2023-09-14,81920600250,skim,CD SKM 8-21,8_to_21_days,8.0,21.0,,6,15.54,2.59,11.356235351999999,1.3684112312152088,uniform_price_week,rawdata_study2.xlsx,2023 data,67
+2023-09-14,81920600255,whole,CD WHL 0-3,0_to_3_days,0.0,3.0,,1,2.59,2.59,1.892705892,1.3684112312152088,uniform_price_week,rawdata_study2.xlsx,2023 data,68
+2023-09-14,81920600254,whole,CD WHL MLK 8-21,8_to_21_days,8.0,21.0,,12,31.08,2.59,22.712470703999998,1.3684112312152088,uniform_price_week,rawdata_study2.xlsx,2023 data,69
+2023-09-14,81920600232,whole,CD WHL MLK HLF GAL,standard,,,,3,7.77,2.59,5.678117675999999,1.3684112312152088,uniform_price_week,rawdata_study2.xlsx,2023 data,70
+2023-09-15,81920600253,2_percent,CD 2% MLK 0-3,0_to_3_days,0.0,3.0,,0,0.0,2.59,0.0,1.3684112312152088,uniform_price_week,rawdata_study2.xlsx,2023 data,71
+2023-09-15,81920600252,2_percent,CD 2% MLK 8-21,8_to_21_days,8.0,21.0,,12,31.08,2.59,22.712470703999998,1.3684112312152088,uniform_price_week,rawdata_study2.xlsx,2023 data,72
+2023-09-15,81920600231,2_percent,CD 2% MLK HLH GAL,standard,,,,2,5.18,2.59,3.785411784,1.3684112312152088,uniform_price_week,rawdata_study2.xlsx,2023 data,73
+2023-09-15,81920600251,skim,CD SKIM 0-3,0_to_3_days,0.0,3.0,,1,2.59,2.59,1.892705892,1.3684112312152088,uniform_price_week,rawdata_study2.xlsx,2023 data,74
+2023-09-15,81920600230,skim,CD SKIM HLF GAL,standard,,,,1,2.59,2.59,1.892705892,1.3684112312152088,uniform_price_week,rawdata_study2.xlsx,2023 data,75
+2023-09-15,81920600250,skim,CD SKM 8-21,8_to_21_days,8.0,21.0,,6,15.54,2.59,11.356235351999999,1.3684112312152088,uniform_price_week,rawdata_study2.xlsx,2023 data,76
+2023-09-15,81920600255,whole,CD WHL 0-3,0_to_3_days,0.0,3.0,,0,0.0,2.59,0.0,1.3684112312152088,uniform_price_week,rawdata_study2.xlsx,2023 data,77
+2023-09-15,81920600254,whole,CD WHL MLK 8-21,8_to_21_days,8.0,21.0,,20,51.8,2.59,37.85411784,1.3684112312152088,uniform_price_week,rawdata_study2.xlsx,2023 data,78
+2023-09-15,81920600232,whole,CD WHL MLK HLF GAL,standard,,,,2,5.18,2.59,3.785411784,1.3684112312152088,uniform_price_week,rawdata_study2.xlsx,2023 data,79
+2023-09-16,81920600253,2_percent,CD 2% MLK 0-3,0_to_3_days,0.0,3.0,,0,0.0,2.59,0.0,1.3684112312152088,uniform_price_week,rawdata_study2.xlsx,2023 data,80
+2023-09-16,81920600252,2_percent,CD 2% MLK 8-21,8_to_21_days,8.0,21.0,,11,28.49,2.59,20.819764812,1.3684112312152088,uniform_price_week,rawdata_study2.xlsx,2023 data,81
+2023-09-16,81920600231,2_percent,CD 2% MLK HLH GAL,standard,,,,6,15.54,2.59,11.356235351999999,1.3684112312152088,uniform_price_week,rawdata_study2.xlsx,2023 data,82
+2023-09-16,81920600251,skim,CD SKIM 0-3,0_to_3_days,0.0,3.0,,1,2.59,2.59,1.892705892,1.3684112312152088,uniform_price_week,rawdata_study2.xlsx,2023 data,83
+2023-09-16,81920600230,skim,CD SKIM HLF GAL,standard,,,,0,0.0,2.59,0.0,1.3684112312152088,uniform_price_week,rawdata_study2.xlsx,2023 data,84
+2023-09-16,81920600250,skim,CD SKM 8-21,8_to_21_days,8.0,21.0,,8,20.72,2.59,15.141647136,1.3684112312152088,uniform_price_week,rawdata_study2.xlsx,2023 data,85
+2023-09-16,81920600255,whole,CD WHL 0-3,0_to_3_days,0.0,3.0,,1,2.59,2.59,1.892705892,1.3684112312152088,uniform_price_week,rawdata_study2.xlsx,2023 data,86
+2023-09-16,81920600254,whole,CD WHL MLK 8-21,8_to_21_days,8.0,21.0,,18,46.62,2.59,34.068706055999996,1.3684112312152088,uniform_price_week,rawdata_study2.xlsx,2023 data,87
+2023-09-16,81920600232,whole,CD WHL MLK HLF GAL,standard,,,,1,2.59,2.59,1.892705892,1.3684112312152088,uniform_price_week,rawdata_study2.xlsx,2023 data,88
+2023-09-17,81920600253,2_percent,CD 2% MLK 0-3,0_to_3_days,0.0,3.0,,0,0.0,2.59,0.0,1.3684112312152088,uniform_price_week,rawdata_study2.xlsx,2023 data,89
+2023-09-17,81920600252,2_percent,CD 2% MLK 8-21,8_to_21_days,8.0,21.0,,29,75.11,2.59,54.888470868,1.3684112312152088,uniform_price_week,rawdata_study2.xlsx,2023 data,90
+2023-09-17,81920600231,2_percent,CD 2% MLK HLH GAL,standard,,,,4,10.36,2.59,7.570823568,1.3684112312152088,uniform_price_week,rawdata_study2.xlsx,2023 data,91
+2023-09-17,81920600251,skim,CD SKIM 0-3,0_to_3_days,0.0,3.0,,1,2.59,2.59,1.892705892,1.3684112312152088,uniform_price_week,rawdata_study2.xlsx,2023 data,92
+2023-09-17,81920600230,skim,CD SKIM HLF GAL,standard,,,,3,7.77,2.59,5.678117675999999,1.3684112312152088,uniform_price_week,rawdata_study2.xlsx,2023 data,93
+2023-09-17,81920600250,skim,CD SKM 8-21,8_to_21_days,8.0,21.0,,7,18.13,2.59,13.248941244,1.3684112312152088,uniform_price_week,rawdata_study2.xlsx,2023 data,94
+2023-09-17,81920600255,whole,CD WHL 0-3,0_to_3_days,0.0,3.0,,3,7.77,2.59,5.678117675999999,1.3684112312152088,uniform_price_week,rawdata_study2.xlsx,2023 data,95
+2023-09-17,81920600254,whole,CD WHL MLK 8-21,8_to_21_days,8.0,21.0,,12,31.08,2.59,22.712470703999998,1.3684112312152088,uniform_price_week,rawdata_study2.xlsx,2023 data,96
+2023-09-17,81920600232,whole,CD WHL MLK HLF GAL,standard,,,,2,5.18,2.59,3.785411784,1.3684112312152088,uniform_price_week,rawdata_study2.xlsx,2023 data,97
+2023-09-18,81920600253,2_percent,CD 2% MLK 0-3,0_to_3_days,0.0,3.0,,2,5.18,2.59,3.785411784,1.3684112312152088,uniform_price_week,rawdata_study2.xlsx,2023 data,98
+2023-09-18,81920600252,2_percent,CD 2% MLK 8-21,8_to_21_days,8.0,21.0,,12,31.08,2.59,22.712470703999998,1.3684112312152088,uniform_price_week,rawdata_study2.xlsx,2023 data,99
+2023-09-18,81920600231,2_percent,CD 2% MLK HLH GAL,standard,,,,8,20.72,2.59,15.141647136,1.3684112312152088,uniform_price_week,rawdata_study2.xlsx,2023 data,100
+2023-09-18,81920600251,skim,CD SKIM 0-3,0_to_3_days,0.0,3.0,,0,0.0,2.59,0.0,1.3684112312152088,uniform_price_week,rawdata_study2.xlsx,2023 data,101
+2023-09-18,81920600230,skim,CD SKIM HLF GAL,standard,,,,0,0.0,2.59,0.0,1.3684112312152088,uniform_price_week,rawdata_study2.xlsx,2023 data,102
+2023-09-18,81920600250,skim,CD SKM 8-21,8_to_21_days,8.0,21.0,,6,15.54,2.59,11.356235351999999,1.3684112312152088,uniform_price_week,rawdata_study2.xlsx,2023 data,103
+2023-09-18,81920600255,whole,CD WHL 0-3,0_to_3_days,0.0,3.0,,0,0.0,2.59,0.0,1.3684112312152088,uniform_price_week,rawdata_study2.xlsx,2023 data,104
+2023-09-18,81920600254,whole,CD WHL MLK 8-21,8_to_21_days,8.0,21.0,,17,44.03,2.59,32.176000164,1.3684112312152088,uniform_price_week,rawdata_study2.xlsx,2023 data,105
+2023-09-18,81920600232,whole,CD WHL MLK HLF GAL,standard,,,,4,10.36,2.59,7.570823568,1.3684112312152088,uniform_price_week,rawdata_study2.xlsx,2023 data,106
+2023-09-19,81920600253,2_percent,CD 2% MLK 0-3,0_to_3_days,0.0,3.0,,2,2.78,1.39,3.785411784,0.7343983055556526,expiry_based_price_week,rawdata_study2.xlsx,2023 data,107
+2023-09-19,81920600252,2_percent,CD 2% MLK 8-21,8_to_21_days,8.0,21.0,,14,47.46,3.39,26.497882488,1.7910865149882464,expiry_based_price_week,rawdata_study2.xlsx,2023 data,108
+2023-09-19,81920600231,2_percent,CD 2% MLK HLH GAL,standard,,,,4,10.36,2.59,7.570823568,1.3684112312152088,expiry_based_price_week,rawdata_study2.xlsx,2023 data,109
+2023-09-19,81920600251,skim,CD SKIM 0-3,0_to_3_days,0.0,3.0,,0,0.0,1.39,0.0,0.7343983055556526,expiry_based_price_week,rawdata_study2.xlsx,2023 data,110
+2023-09-19,81920600230,skim,CD SKIM HLF GAL,standard,,,,3,7.77,2.59,5.678117675999999,1.3684112312152088,expiry_based_price_week,rawdata_study2.xlsx,2023 data,111
+2023-09-19,81920600250,skim,CD SKM 8-21,8_to_21_days,8.0,21.0,,4,13.56,3.39,7.570823568,1.7910865149882464,expiry_based_price_week,rawdata_study2.xlsx,2023 data,112
+2023-09-19,81920600255,whole,CD WHL 0-3,0_to_3_days,0.0,3.0,,3,4.17,1.39,5.678117675999999,0.7343983055556526,expiry_based_price_week,rawdata_study2.xlsx,2023 data,113
+2023-09-19,81920600254,whole,CD WHL MLK 8-21,8_to_21_days,8.0,21.0,,16,54.24,3.39,30.283294272,1.7910865149882464,expiry_based_price_week,rawdata_study2.xlsx,2023 data,114
+2023-09-19,81920600232,whole,CD WHL MLK HLF GAL,standard,,,,6,15.54,2.59,11.356235351999999,1.3684112312152088,expiry_based_price_week,rawdata_study2.xlsx,2023 data,115
+2023-09-20,81920600253,2_percent,CD 2% MLK 0-3,0_to_3_days,0.0,3.0,,4,5.56,1.39,7.570823568,0.7343983055556526,expiry_based_price_week,rawdata_study2.xlsx,2023 data,116
+2023-09-20,81920600252,2_percent,CD 2% MLK 8-21,8_to_21_days,8.0,21.0,,11,37.29,3.39,20.819764812,1.7910865149882464,expiry_based_price_week,rawdata_study2.xlsx,2023 data,117
+2023-09-20,81920600231,2_percent,CD 2% MLK HLH GAL,standard,,,,11,28.49,2.59,20.819764812,1.3684112312152088,expiry_based_price_week,rawdata_study2.xlsx,2023 data,118
+2023-09-20,81920600251,skim,CD SKIM 0-3,0_to_3_days,0.0,3.0,,0,0.0,1.39,0.0,0.7343983055556526,expiry_based_price_week,rawdata_study2.xlsx,2023 data,119
+2023-09-20,81920600230,skim,CD SKIM HLF GAL,standard,,,,2,5.18,2.59,3.785411784,1.3684112312152088,expiry_based_price_week,rawdata_study2.xlsx,2023 data,120
+2023-09-20,81920600250,skim,CD SKM 8-21,8_to_21_days,8.0,21.0,,2,6.78,3.39,3.785411784,1.7910865149882464,expiry_based_price_week,rawdata_study2.xlsx,2023 data,121
+2023-09-20,81920600255,whole,CD WHL 0-3,0_to_3_days,0.0,3.0,,4,5.56,1.39,7.570823568,0.7343983055556526,expiry_based_price_week,rawdata_study2.xlsx,2023 data,122
+2023-09-20,81920600254,whole,CD WHL MLK 8-21,8_to_21_days,8.0,21.0,,12,40.68,3.39,22.712470703999998,1.7910865149882464,expiry_based_price_week,rawdata_study2.xlsx,2023 data,123
+2023-09-20,81920600232,whole,CD WHL MLK HLF GAL,standard,,,,5,12.95,2.59,9.46352946,1.3684112312152088,expiry_based_price_week,rawdata_study2.xlsx,2023 data,124
+2023-09-21,81920600253,2_percent,CD 2% MLK 0-3,0_to_3_days,0.0,3.0,,0,0.0,1.39,0.0,0.7343983055556526,expiry_based_price_week,rawdata_study2.xlsx,2023 data,125
+2023-09-21,81920600252,2_percent,CD 2% MLK 8-21,8_to_21_days,8.0,21.0,,9,30.51,3.39,17.034353027999998,1.7910865149882464,expiry_based_price_week,rawdata_study2.xlsx,2023 data,126
+2023-09-21,81920600231,2_percent,CD 2% MLK HLH GAL,standard,,,,12,31.08,2.59,22.712470703999998,1.3684112312152088,expiry_based_price_week,rawdata_study2.xlsx,2023 data,127
+2023-09-21,81920600251,skim,CD SKIM 0-3,0_to_3_days,0.0,3.0,,4,5.56,1.39,7.570823568,0.7343983055556526,expiry_based_price_week,rawdata_study2.xlsx,2023 data,128
+2023-09-21,81920600230,skim,CD SKIM HLF GAL,standard,,,,4,10.36,2.59,7.570823568,1.3684112312152088,expiry_based_price_week,rawdata_study2.xlsx,2023 data,129
+2023-09-21,81920600250,skim,CD SKM 8-21,8_to_21_days,8.0,21.0,,9,30.51,3.39,17.034353027999998,1.7910865149882464,expiry_based_price_week,rawdata_study2.xlsx,2023 data,130
+2023-09-21,81920600255,whole,CD WHL 0-3,0_to_3_days,0.0,3.0,,4,5.56,1.39,7.570823568,0.7343983055556526,expiry_based_price_week,rawdata_study2.xlsx,2023 data,131
+2023-09-21,81920600254,whole,CD WHL MLK 8-21,8_to_21_days,8.0,21.0,,9,30.51,3.39,17.034353027999998,1.7910865149882464,expiry_based_price_week,rawdata_study2.xlsx,2023 data,132
+2023-09-21,81920600232,whole,CD WHL MLK HLF GAL,standard,,,,3,7.77,2.59,5.678117675999999,1.3684112312152088,expiry_based_price_week,rawdata_study2.xlsx,2023 data,133
+2023-09-22,81920600253,2_percent,CD 2% MLK 0-3,0_to_3_days,0.0,3.0,,0,0.0,1.39,0.0,0.7343983055556526,expiry_based_price_week,rawdata_study2.xlsx,2023 data,134
+2023-09-22,81920600252,2_percent,CD 2% MLK 8-21,8_to_21_days,8.0,21.0,,9,30.51,3.39,17.034353027999998,1.7910865149882464,expiry_based_price_week,rawdata_study2.xlsx,2023 data,135
+2023-09-22,81920600231,2_percent,CD 2% MLK HLH GAL,standard,,,,6,15.54,2.59,11.356235351999999,1.3684112312152088,expiry_based_price_week,rawdata_study2.xlsx,2023 data,136
+2023-09-22,81920600251,skim,CD SKIM 0-3,0_to_3_days,0.0,3.0,,0,0.0,1.39,0.0,0.7343983055556526,expiry_based_price_week,rawdata_study2.xlsx,2023 data,137
+2023-09-22,81920600230,skim,CD SKIM HLF GAL,standard,,,,1,2.59,2.59,1.892705892,1.3684112312152088,expiry_based_price_week,rawdata_study2.xlsx,2023 data,138
+2023-09-22,81920600250,skim,CD SKM 8-21,8_to_21_days,8.0,21.0,,2,6.78,3.39,3.785411784,1.7910865149882464,expiry_based_price_week,rawdata_study2.xlsx,2023 data,139
+2023-09-22,81920600255,whole,CD WHL 0-3,0_to_3_days,0.0,3.0,,4,5.56,1.39,7.570823568,0.7343983055556526,expiry_based_price_week,rawdata_study2.xlsx,2023 data,140
+2023-09-22,81920600254,whole,CD WHL MLK 8-21,8_to_21_days,8.0,21.0,,10,33.9,3.39,18.92705892,1.7910865149882464,expiry_based_price_week,rawdata_study2.xlsx,2023 data,141
+2023-09-22,81920600232,whole,CD WHL MLK HLF GAL,standard,,,,14,36.26,2.59,26.497882488,1.3684112312152088,expiry_based_price_week,rawdata_study2.xlsx,2023 data,142
+2023-09-23,81920600253,2_percent,CD 2% MLK 0-3,0_to_3_days,0.0,3.0,,4,5.56,1.39,7.570823568,0.7343983055556526,expiry_based_price_week,rawdata_study2.xlsx,2023 data,143
+2023-09-23,81920600252,2_percent,CD 2% MLK 8-21,8_to_21_days,8.0,21.0,,12,40.68,3.39,22.712470703999998,1.7910865149882464,expiry_based_price_week,rawdata_study2.xlsx,2023 data,144
+2023-09-23,81920600231,2_percent,CD 2% MLK HLH GAL,standard,,,,10,25.9,2.59,18.92705892,1.3684112312152088,expiry_based_price_week,rawdata_study2.xlsx,2023 data,145
+2023-09-23,81920600251,skim,CD SKIM 0-3,0_to_3_days,0.0,3.0,,4,5.56,1.39,7.570823568,0.7343983055556526,expiry_based_price_week,rawdata_study2.xlsx,2023 data,146
+2023-09-23,81920600230,skim,CD SKIM HLF GAL,standard,,,,2,5.18,2.59,3.785411784,1.3684112312152088,expiry_based_price_week,rawdata_study2.xlsx,2023 data,147
+2023-09-23,81920600250,skim,CD SKM 8-21,8_to_21_days,8.0,21.0,,5,16.95,3.39,9.46352946,1.7910865149882464,expiry_based_price_week,rawdata_study2.xlsx,2023 data,148
+2023-09-23,81920600255,whole,CD WHL 0-3,0_to_3_days,0.0,3.0,,3,4.17,1.39,5.678117675999999,0.7343983055556526,expiry_based_price_week,rawdata_study2.xlsx,2023 data,149
+2023-09-23,81920600254,whole,CD WHL MLK 8-21,8_to_21_days,8.0,21.0,,12,40.68,3.39,22.712470703999998,1.7910865149882464,expiry_based_price_week,rawdata_study2.xlsx,2023 data,150
+2023-09-23,81920600232,whole,CD WHL MLK HLF GAL,standard,,,,6,15.54,2.59,11.356235351999999,1.3684112312152088,expiry_based_price_week,rawdata_study2.xlsx,2023 data,151
+2023-09-24,81920600253,2_percent,CD 2% MLK 0-3,0_to_3_days,0.0,3.0,,0,0.0,1.39,0.0,0.7343983055556526,expiry_based_price_week,rawdata_study2.xlsx,2023 data,152
+2023-09-24,81920600252,2_percent,CD 2% MLK 8-21,8_to_21_days,8.0,21.0,,13,44.07,3.39,24.605176596,1.7910865149882464,expiry_based_price_week,rawdata_study2.xlsx,2023 data,153
+2023-09-24,81920600231,2_percent,CD 2% MLK HLH GAL,standard,,,,14,36.26,2.59,26.497882488,1.3684112312152088,expiry_based_price_week,rawdata_study2.xlsx,2023 data,154
+2023-09-24,81920600251,skim,CD SKIM 0-3,0_to_3_days,0.0,3.0,,0,0.0,1.39,0.0,0.7343983055556526,expiry_based_price_week,rawdata_study2.xlsx,2023 data,155
+2023-09-24,81920600230,skim,CD SKIM HLF GAL,standard,,,,2,5.18,2.59,3.785411784,1.3684112312152088,expiry_based_price_week,rawdata_study2.xlsx,2023 data,156
+2023-09-24,81920600250,skim,CD SKM 8-21,8_to_21_days,8.0,21.0,,2,6.78,3.39,3.785411784,1.7910865149882464,expiry_based_price_week,rawdata_study2.xlsx,2023 data,157
+2023-09-24,81920600255,whole,CD WHL 0-3,0_to_3_days,0.0,3.0,,7,9.73,1.39,13.248941244,0.7343983055556526,expiry_based_price_week,rawdata_study2.xlsx,2023 data,158
+2023-09-24,81920600254,whole,CD WHL MLK 8-21,8_to_21_days,8.0,21.0,,12,40.68,3.39,22.712470703999998,1.7910865149882464,expiry_based_price_week,rawdata_study2.xlsx,2023 data,159
+2023-09-24,81920600232,whole,CD WHL MLK HLF GAL,standard,,,,11,28.49,2.59,20.819764812,1.3684112312152088,expiry_based_price_week,rawdata_study2.xlsx,2023 data,160
+2023-09-25,81920600253,2_percent,CD 2% MLK 0-3,0_to_3_days,0.0,3.0,,6,8.34,1.39,11.356235351999999,0.7343983055556526,expiry_based_price_week,rawdata_study2.xlsx,2023 data,161
+2023-09-25,81920600252,2_percent,CD 2% MLK 8-21,8_to_21_days,8.0,21.0,,17,57.63,3.39,32.176000164,1.7910865149882464,expiry_based_price_week,rawdata_study2.xlsx,2023 data,162
+2023-09-25,81920600231,2_percent,CD 2% MLK HLH GAL,standard,,,,7,18.13,2.59,13.248941244,1.3684112312152088,expiry_based_price_week,rawdata_study2.xlsx,2023 data,163
+2023-09-25,81920600251,skim,CD SKIM 0-3,0_to_3_days,0.0,3.0,,2,2.78,1.39,3.785411784,0.7343983055556526,expiry_based_price_week,rawdata_study2.xlsx,2023 data,164
+2023-09-25,81920600230,skim,CD SKIM HLF GAL,standard,,,,3,7.77,2.59,5.678117675999999,1.3684112312152088,expiry_based_price_week,rawdata_study2.xlsx,2023 data,165
+2023-09-25,81920600250,skim,CD SKM 8-21,8_to_21_days,8.0,21.0,,2,6.78,3.39,3.785411784,1.7910865149882464,expiry_based_price_week,rawdata_study2.xlsx,2023 data,166
+2023-09-25,81920600255,whole,CD WHL 0-3,0_to_3_days,0.0,3.0,,2,2.78,1.39,3.785411784,0.7343983055556526,expiry_based_price_week,rawdata_study2.xlsx,2023 data,167
+2023-09-25,81920600254,whole,CD WHL MLK 8-21,8_to_21_days,8.0,21.0,,13,44.07,3.39,24.605176596,1.7910865149882464,expiry_based_price_week,rawdata_study2.xlsx,2023 data,168
+2023-09-25,81920600232,whole,CD WHL MLK HLF GAL,standard,,,,6,15.54,2.59,11.356235351999999,1.3684112312152088,expiry_based_price_week,rawdata_study2.xlsx,2023 data,169

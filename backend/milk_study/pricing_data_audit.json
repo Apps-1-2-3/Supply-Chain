@@ -1,0 +1,66 @@
+{
+  "verified_current_source": {
+    "rows": 7861,
+    "product_ids": [
+      1029743
+    ],
+    "product_types": [
+      "FLUID MILK WHITE ONLY"
+    ],
+    "packages": [
+      "1 GA"
+    ],
+    "positive_price_count": 7858,
+    "distinct_paid_prices": 73,
+    "paid_price_usd_per_gallon_quantiles": {
+      "0.0": 0.0,
+      "0.05": 1.77,
+      "0.5": 2.69,
+      "0.95": 2.79,
+      "1.0": 2.99
+    },
+    "missing_for_pricing": [
+      "posted prices in nonpurchase periods",
+      "complete store demand",
+      "batch expiry",
+      "inventory",
+      "procurement cost"
+    ],
+    "conclusion": "Verified milk purchases; not a measured expiry-aware demand-response dataset."
+  },
+  "unverified_candidate": {
+    "source": "https://huggingface.co/datasets/DataFrek/Dairy_Data",
+    "file": "dairy_dataset.csv",
+    "all_rows": 4325,
+    "milk_rows": 429,
+    "columns": [
+      "Location",
+      "Total Land Area (acres)",
+      "Number of Cows",
+      "Farm Size",
+      "Date",
+      "Product ID",
+      "Product Name",
+      "Brand",
+      "Quantity (liters/kg)",
+      "Price per Unit",
+      "Total Value",
+      "Shelf Life (days)",
+      "Storage Condition",
+      "Production Date",
+      "Expiration Date",
+      "Quantity Sold (liters/kg)",
+      "Price per Unit (sold)",
+      "Approx. Total Revenue(INR)",
+      "Customer Location",
+      "Sales Channel",
+      "Quantity in Stock (liters/kg)",
+      "Minimum Stock Threshold (liters/kg)",
+      "Reorder Quantity (liters/kg)"
+    ],
+    "provenance": "Retailer collection method and original observational origin not verified; do not use as verified empirical pricing data.",
+    "rows_date_after_expiry": 346,
+    "rows_sold_above_quantity": 0
+  },
+  "decision": "Keep verified milk purchases as context. No replacement verified for observed expiry-dependent sales response. Pricing curves must be explicit user-calibrated scenarios unless suitable retailer/experimental records are obtained."
+}

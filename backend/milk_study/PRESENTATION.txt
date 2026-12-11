@@ -1,0 +1,3 @@
+Our commodity is plain white fluid milk, in a one-gallon package. We use product 1029743 from the 84.51-degree Customer Journey study distributed through completejourney. Product metadata explicitly identifies it as FLUID MILK WHITE ONLY. All 7,861 exported purchase records refer to that same product.
+
+We predict daily recorded purchases by the observed household panel. We compare a seven-day seasonal baseline, Ridge regression and gradient boosting using a chronological future-date holdout. We do not claim to predict total store demand or to have observed expiry, inventory or stockouts.

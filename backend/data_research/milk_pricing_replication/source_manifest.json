@@ -1,0 +1,36 @@
+{
+  "repository": "https://github.com/aaronadalja/dynamic-milk-pricing-replication-1",
+  "commit": "a40198f59fc7eca526e0d206b34f78013a5b2623",
+  "files": [
+    {
+      "path": "README.md",
+      "source_url": "https://raw.githubusercontent.com/aaronadalja/dynamic-milk-pricing-replication-1/a40198f59fc7eca526e0d206b34f78013a5b2623/README.md",
+      "bytes": 855,
+      "sha256": "479420b0d331f3d2bd8cfc84a6996ccfa0d6d07db92f9ca3fa7e855ab59ea3d2"
+    },
+    {
+      "path": "Milk_pricing_study1_replication.R",
+      "source_url": "https://raw.githubusercontent.com/aaronadalja/dynamic-milk-pricing-replication-1/a40198f59fc7eca526e0d206b34f78013a5b2623/Milk_pricing_study1_replication.R",
+      "bytes": 8869,
+      "sha256": "96ef909659826999b85ad2853d74138b4041a25704a37c4d2e961695394239eb"
+    },
+    {
+      "path": "Milk_pricing_study2_replication.R",
+      "source_url": "https://raw.githubusercontent.com/aaronadalja/dynamic-milk-pricing-replication-1/a40198f59fc7eca526e0d206b34f78013a5b2623/Milk_pricing_study2_replication.R",
+      "bytes": 55397,
+      "sha256": "df66751c620e5c8298d6181b75dc08c7b8764cc96d17e28c82f6bb99f4d63d33"
+    },
+    {
+      "path": "data/rawdata_study1.csv",
+      "source_url": "https://raw.githubusercontent.com/aaronadalja/dynamic-milk-pricing-replication-1/a40198f59fc7eca526e0d206b34f78013a5b2623/data/rawdata_study1.csv",
+      "bytes": 707585,
+      "sha256": "a1e9f9bfff23fb9fbe5785bb00c403eaabe6abe62621c6f7ec35e9d86ba144b0"
+    },
+    {
+      "path": "data/rawdata_study2.xlsx",
+      "source_url": "https://raw.githubusercontent.com/aaronadalja/dynamic-milk-pricing-replication-1/a40198f59fc7eca526e0d206b34f78013a5b2623/data/rawdata_study2.xlsx",
+      "bytes": 26422,
+      "sha256": "91a1d6456d1737ff88dfd87b8e944dbe4f9e88e567073702ac8f138f8098b7e6"
+    }
+  ]
+}
